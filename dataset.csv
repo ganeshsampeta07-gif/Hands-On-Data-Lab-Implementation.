@@ -1,0 +1,124 @@
+student_name,gender,department,attendance_percent,marks,study_hours_per_week,grade
+Student 001,Female,Computer Science,74.6,91.1,13.2,A
+Student 002,Male,Business,66.4,77.0,15.8,B
+Student 003,Female,Engineering,81.2,84.8,12.5,B
+Student 004,Male,Arts,91.9,81.8,8.6,B
+Student 005,Female,Computer Science,94.1,91.5,12.3,A
+Student 006,Male,Business,,69.6,8.6,C
+Student 007,Female,Engineering,83.6,90.1,15.5,A
+Student 008,Male,Arts,95.0,77.4,9.3,B
+Student 009,Female,Computer Science,80.8,85.1,10.3,A
+Student 010,Male,Business,87.7,89.2,13.5,A
+Student 011,Female,Engineering,80.3,97.2,20.6,A
+Student 012,Male,Arts,89.5,84.1,8.7,B
+Student 013,Female,Computer Science,76.4,77.1,11.5,B
+Student 014,Male,Business,90.7,93.0,14.6,A
+Student 015,Female,Engineering,86.1,80.4,,B
+Student 016,Male,Arts,91.8,86.5,12.9,A
+Student 017,Female,Computer Science,84.6,93.1,14.7,A
+Student 018,Male,Business,70.9,82.4,14.5,B
+Student 019,Female,Engineering,78.3,77.5,10.1,B
+Student 020,Male,Arts,76.2,98.5,18.0,A
+Student 021,Female,Computer Science,81.0,72.5,5.3,C
+Student 022,Male,Business,90.4,94.1,14.3,A
+Student 023,Female,Engineering,79.8,86.8,10.6,A
+Student 024,Male,Arts,72.5,69.5,11.2,C
+Student 025,Female,Computer Science,88.5,80.1,8.3,B
+Student 026,Male,Business,80.2,88.3,14.8,A
+Student 027,Female,Engineering,81.2,92.1,14.5,A
+Student 028,Male,Arts,80.7,72.8,9.4,C
+Student 029,Female,Computer Science,,73.6,7.2,C
+Student 030,Male,Business,88.3,86.7,12.0,A
+Student 031,Female,Engineering,83.1,86.6,14.7,A
+Student 032,Male,Arts,68.8,67.4,11.7,C
+Student 033,Female,Computer Science,75.0,75.7,6.7,B
+Student 034,Male,Business,80.6,83.6,8.4,B
+Student 035,Female,Engineering,90.6,76.6,10.6,B
+Student 036,Male,Arts,75.4,75.6,11.2,B
+Student 037,Female,Computer Science,68.5,91.8,15.4,A
+Student 038,Male,Business,78.7,73.1,13.0,C
+Student 039,Female,Engineering,79.2,85.6,12.3,A
+Student 040,Male,Arts,98.4,,12.1,
+Student 041,Female,Computer Science,85.6,79.2,7.9,B
+Student 042,Male,Business,91.5,97.5,17.4,A
+Student 043,Female,Engineering,73.3,89.4,17.9,A
+Student 044,Male,Arts,80.5,63.7,8.3,D
+Student 045,Female,Computer Science,82.0,79.8,14.5,B
+Student 046,Male,Business,86.8,80.8,7.9,B
+Student 047,Female,Engineering,100.0,100.0,20.0,A
+Student 048,Male,Arts,64.8,71.2,8.0,C
+Student 049,Female,Computer Science,80.3,73.9,8.7,C
+Student 050,Male,Business,93.6,84.6,11.4,B
+Student 051,Female,Engineering,74.7,69.4,11.4,C
+Student 052,Male,Arts,83.5,89.9,,A
+Student 053,Female,Computer Science,92.8,85.0,12.5,B
+Student 054,Male,Business,75.3,66.0,7.3,C
+Student 055,Female,Engineering,76.6,100.0,20.5,A
+Student 056,Male,Arts,92.4,78.8,8.4,B
+Student 057,Female,Computer Science,83.6,79.6,11.4,B
+Student 058,Male,Business,79.9,76.6,13.8,B
+Student 059,Female,Engineering,85.6,85.7,6.9,A
+Student 060,Male,Arts,82.9,84.5,12.6,B
+Student 061,Female,Computer Science,86.0,93.5,17.2,A
+Student 062,Male,Business,87.9,100.0,16.4,A
+Student 063,Female,Engineering,73.0,73.9,12.7,C
+Student 064,Male,Arts,99.5,96.8,18.6,A
+Student 065,Female,Computer Science,97.2,77.6,10.5,B
+Student 066,Male,Business,89.8,73.8,8.4,C
+Student 067,Female,Engineering,82.5,86.5,12.0,A
+Student 068,Male,Arts,84.8,97.4,17.6,A
+Student 069,Female,Computer Science,83.6,63.1,3.8,D
+Student 070,Male,Business,76.1,68.7,7.1,C
+Student 071,Female,Engineering,72.1,89.4,15.7,A
+Student 072,Male,Arts,81.1,84.0,10.1,B
+Student 073,Female,Computer Science,96.0,91.4,14.2,A
+Student 074,Male,Business,,78.2,9.2,B
+Student 075,Female,Engineering,74.2,84.4,12.7,B
+Student 076,Male,Arts,100.0,100.0,12.9,A
+Student 077,Female,Computer Science,81.4,67.8,8.6,C
+Student 078,Male,Business,86.8,86.8,9.6,A
+Student 079,Female,Engineering,78.1,62.3,9.1,D
+Student 080,Male,Arts,74.4,74.4,11.3,C
+Student 081,Female,Computer Science,83.2,66.0,8.5,C
+Student 082,Male,Business,100.0,65.3,6.1,C
+Student 083,Female,Engineering,100.0,99.6,7.6,A
+Student 084,Male,Arts,80.7,73.8,7.3,C
+Student 085,Female,Computer Science,75.1,95.6,18.9,A
+Student 086,Male,Business,87.9,86.9,15.1,A
+Student 087,Female,Engineering,71.6,79.0,11.5,B
+Student 088,Male,Arts,86.1,75.9,10.9,B
+Student 089,Female,Computer Science,93.1,,13.9,
+Student 090,Male,Business,84.5,85.4,13.4,A
+Student 091,Female,Engineering,86.8,78.7,9.1,B
+Student 092,Male,Arts,98.2,100.0,20.4,A
+Student 093,Female,Computer Science,74.0,85.5,8.9,A
+Student 094,Male,Business,88.3,73.3,13.1,C
+Student 095,Female,Engineering,88.1,85.0,15.7,A
+Student 096,Male,Arts,86.4,78.6,10.1,B
+Student 097,Female,Computer Science,83.1,81.2,,B
+Student 098,Male,Business,97.2,68.6,12.6,C
+Student 099,Female,Engineering,85.6,85.0,11.1,A
+Student 100,Male,Arts,68.2,77.3,10.5,B
+Student 101,Female,Computer Science,70.2,100.0,18.9,A
+Student 102,Male,Business,83.4,72.4,10.7,C
+Student 103,Female,Engineering,95.7,88.5,10.7,A
+Student 104,Male,Arts,94.6,100.0,18.9,A
+Student 105,Female,Computer Science,88.0,100.0,19.0,A
+Student 106,Male,Business,84.6,75.4,10.8,B
+Student 107,Female,Engineering,73.4,95.5,16.0,A
+Student 108,Male,Arts,94.5,87.5,11.2,A
+Student 109,Female,Computer Science,90.6,90.5,19.3,A
+Student 110,Male,Business,73.5,76.0,11.7,B
+Student 111,Female,Engineering,89.7,92.9,18.0,A
+Student 112,Male,Arts,84.3,64.9,7.9,D
+Student 113,Female,Computer Science,86.8,88.8,9.3,A
+Student 114,Male,Business,63.4,84.9,14.4,B
+Student 115,Female,Engineering,87.7,97.2,12.3,A
+Student 116,Male,Arts,78.7,67.9,3.7,C
+Student 117,Female,Computer Science,97.3,78.3,5.7,B
+Student 118,Male,Business,78.9,93.8,15.4,A
+Student 119,Female,Engineering,86.1,95.1,16.3,A
+Student 120,Male,Arts,76.2,80.9,13.1,B
+Student 011,Female,Engineering,80.3,97.2,20.6,A
+Student 026,Male,Business,80.2,88.3,14.8,A
+Student 051,Female,Engineering,74.7,69.4,11.4,C
